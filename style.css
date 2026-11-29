@@ -1092,3 +1092,485 @@ img {
     }
 
 }
+/* ==========================================
+   Contact Section & Footer
+   Bengali Typography: Noto Sans Bengali
+   Heading Font: Noto Serif Bengali
+========================================== */
+
+
+/* ==========================================
+   Contact Section
+========================================== */
+
+.contact-section {
+    padding: 75px 20px;
+    background: #f8faf8;
+}
+
+.contact-container {
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+
+/* Contact Heading */
+
+.contact-heading {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.contact-subtitle {
+    display: inline-block;
+    font-family: 'Noto Sans Bengali', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #198754;
+    margin-bottom: 12px;
+}
+
+.contact-heading h2 {
+    font-family: 'Noto Serif Bengali', serif;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.6;
+    color: #173d2b;
+    margin: 0 0 15px;
+}
+
+.contact-heading p {
+    font-family: 'Noto Sans Bengali', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.9;
+    color: #666;
+    margin: 0;
+}
+
+
+/* Contact Layout */
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 35px;
+    align-items: stretch;
+}
+
+
+/* ==========================================
+   Contact Information
+========================================== */
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+
+/* Contact Icons */
+
+.contact-icon {
+    flex-shrink: 0;
+
+    width: 48px;
+    height: 48px;
+
+    background: #e4f3e9;
+    color: #198754;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-family: 'Noto Sans Bengali', sans-serif;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+
+/* Contact Text */
+
+.contact-text {
+    min-width: 0;
+}
+
+.contact-text h3 {
+    font-family: 'Noto Serif Bengali', serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.7;
+    color: #173d2b;
+
+    margin: 0 0 8px;
+}
+
+.contact-text p {
+    font-family: 'Noto Sans Bengali', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    line-height: 2;
+    color: #555;
+
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+.contact-text a {
+    font-family: 'Noto Sans Bengali', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.9;
+
+    color: #198754;
+    text-decoration: none;
+
+    overflow-wrap: anywhere;
+}
+
+.contact-text a:hover {
+    color: #126b40;
+    text-decoration: underline;
+}
+
+
+/* ==========================================
+   Google Map
+========================================== */
+
+.contact-map {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-map iframe {
+    width: 100%;
+    height: 350px;
+
+    border: 0;
+    border-radius: 12px;
+}
+
+
+/* Google Maps Button */
+
+.map-button {
+    display: inline-flex;
+    align-self: flex-start;
+    align-items: center;
+    justify-content: center;
+
+    padding: 13px 22px;
+
+    background: #198754;
+    color: #ffffff;
+
+    font-family: 'Noto Sans Bengali', sans-serif;
+    font-size: 15px;
+    font-weight: 500;
+    line-height: 1.8;
+
+    text-decoration: none;
+    border-radius: 6px;
+
+    transition: background 0.3s ease;
+}
+
+.map-button:hover {
+    background: #126b40;
+    color: #ffffff;
+}
+
+
+/* ==========================================
+   Footer
+========================================== */
+
+.site-footer {
+    background: #173d2b;
+    color: #ffffff;
+}
+
+.footer-container {
+    max-width: 1200px;
+    width: 100%;
+
+    margin: 0 auto;
+    padding: 55px 20px;
+
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1.2fr 1fr;
+    gap: 35px;
+}
+
+
+/* Footer Headings */
+
+.site-footer h3 {
+    font-family: 'Noto Serif Bengali', serif;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 1.8;
+
+    color: #ffffff;
+
+    margin: 0 0 20px;
+}
+
+
+/* ==========================================
+   Footer About
+========================================== */
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 18px;
+}
+
+.footer-logo img {
+    width: 60px;
+    height: 60px;
+
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.footer-logo h3 {
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.footer-about p {
+    font-family: 'Noto Sans Bengali', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 2;
+
+    color: #d9e5dc;
+    margin: 0;
+}
+
+
+/* ==========================================
+   Footer Links
+========================================== */
+
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.site-footer a {
+    font-family: 'Noto Sans Bengali', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.9;
+
+    color: #d9e5dc;
+    text-decoration: none;
+
+    overflow-wrap: anywhere;
+}
+
+.site-footer a:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+
+/* ==========================================
+   Footer Contact
+========================================== */
+
+.footer-contact p {
+    font-family: 'Noto Sans Bengali', sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 2;
+
+    color: #d9e5dc;
+    margin: 0 0 12px;
+}
+
+
+/* ==========================================
+   Footer Social
+========================================== */
+
+.facebook-link {
+    display: inline-block;
+
+    padding: 10px 16px;
+
+    border: 1px solid #8da998;
+    border-radius: 6px;
+
+    font-family: 'Noto Sans Bengali', sans-serif;
+    font-size: 14px;
+    line-height: 1.8;
+
+    transition: background 0.3s ease;
+}
+
+.facebook-link:hover {
+    background: #24583d;
+    text-decoration: none !important;
+}
+
+
+/* ==========================================
+   Copyright
+========================================== */
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+
+    padding: 20px 15px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-family: 'Noto Sans Bengali', sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.9;
+
+    color: #d9e5dc;
+    margin: 0;
+}
+
+
+/* ==========================================
+   Tablet Responsive
+========================================== */
+
+@media (max-width: 992px) {
+
+    .contact-content {
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .footer-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 35px;
+    }
+
+}
+
+
+/* ==========================================
+   Mobile Responsive
+========================================== */
+
+@media (max-width: 576px) {
+
+    .contact-section {
+        padding: 45px 15px;
+    }
+
+    .contact-heading {
+        margin-bottom: 30px;
+    }
+
+    .contact-heading h2 {
+        font-size: 25px;
+        line-height: 1.7;
+    }
+
+    .contact-heading p {
+        font-size: 14px;
+        line-height: 2;
+    }
+
+    .contact-content {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
+    }
+
+    .contact-info {
+        gap: 22px;
+    }
+
+    .contact-item {
+        gap: 14px;
+    }
+
+    .contact-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 20px;
+    }
+
+    .contact-text h3 {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .contact-text p,
+    .contact-text a {
+        font-size: 14px;
+        line-height: 2;
+    }
+
+    .contact-map iframe {
+        height: 280px;
+    }
+
+    .map-button {
+        align-self: stretch;
+        text-align: center;
+    }
+
+    .footer-container {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 30px;
+
+        padding: 40px 20px;
+    }
+
+    .footer-logo h3 {
+        font-size: 16px;
+    }
+
+    .site-footer h3 {
+        font-size: 17px;
+        line-height: 1.8;
+    }
+
+    .footer-about p,
+    .footer-contact p,
+    .site-footer a {
+        font-size: 14px;
+        line-height: 2;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+        line-height: 1.9;
+    }
+
+}
