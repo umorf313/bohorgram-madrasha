@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="bn">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>অনুদান | জামেয়া ইসলামিয়া বহরগ্রাম</title>
+
+    <meta name="description" content="জামেয়া ইসলামিয়া বহরগ্রামের দ্বীনি শিক্ষা ও উন্নয়ন কার্যক্রমে অনুদান প্রদান করুন।">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Serif+Bengali:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="style.css">
+
+
+    <!-- Donation Page CSS -->
+
+    <style>
+
+        /* ==============================
+           Donation Main Section
+        ============================== */
+
+        .donation-section {
+            background: #f8faf8;
+            padding: 75px 20px;
+        }
+
+        .donation-container {
+            max-width: 1100px;
+            width: 100%;
+            margin: auto;
+        }
+
+
+        /* Donation Heading */
+
+        .donation-heading {
+            text-align: center;
+            max-width: 800px;
+            margin: 0 auto 50px;
+        }
+
+        .donation-subtitle {
+            display: inline-block;
+            font-family: 'Noto Sans Bengali', sans-serif;
+            font-size: 16px;
+            font-weight: 600;
+            color: #198754;
+            margin-bottom: 12px;
+        }
+
+        .donation-heading h1 {
+            font-family: 'Noto Serif Bengali', serif;
+            font-size: 32px;
+            font-weight: 700;
+            line-height: 1.7;
+            color: #173d2b;
+            margin: 0 0 15px;
+        }
+
+        .donation-heading p {
+            font-family: 'Noto Sans Bengali', sans-serif;
+            font-size: 16px;
+            line-height: 2;
+            color: #666;
+            margin: 0;
+        }
+
+
+        /* ==============================
+           Donation Cards
+        ============================== */
+
+        .donation-cards {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 30px;
+        }
+
+        .donation-card {
+            background: #ffffff;
+            border: 1px solid #e4eee7;
+            border-radius: 14px;
+            padding: 35px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            transition: 0.3s ease;
+        }
+
+        .donation-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            border-color: #198754;
+        }
+
+
+        /* Institution Logos */
+
+        .donation-logo {
+            width: 160px;
+            height: 85px;
+
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            margin-bottom: 20px;
+        }
+
+        .donation-logo img {
+            max-width: 100%;
+            max-height: 75px;
+
+            width: auto;
+            height: auto;
+
+            object-fit: contain;
+            display: block;
+        }
+
+
+        /* Card Heading */
+
+        .donation-card h2 {
+            font-family: 'Noto Serif Bengali', serif;
+            font-size: 23px;
+            font-weight: 600;
+            line-height: 1.7;
+            color: #173d2b;
+            margin: 22px 0 18px;
+        }
+
+
+        /* Account Information */
+
+        .donation-info {
+            text-align: left;
+        }
+
+        .donation-info p {
+            font-family: 'Noto Sans Bengali', sans-serif;
+            font-size: 15px;
+            line-height: 2;
+            color: #555;
+            margin: 0 0 10px;
+            overflow-wrap: anywhere;
+        }
+
+        .donation-info strong {
+            color: #173d2b;
+            font-weight: 600;
+        }
+
+
+        /* Account Number Box */
+
+        .donation-number {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+
+            background: #f5f8f5;
+            border: 1px dashed #b7c9ba;
+            border-radius: 8px;
+
+            padding: 13px;
+            margin-top: 15px;
+        }
+
+        .donation-number span {
+            font-family: 'Noto Sans Bengali', sans-serif;
+            font-size: 17px;
+            font-weight: 700;
+            color: #173d2b;
+            overflow-wrap: anywhere;
+        }
+
+
+        /* Copy Button */
+
+        .copy-button {
+            flex-shrink: 0;
+
+            background: #198754;
+            color: #ffffff;
+
+            border: none;
+            border-radius: 6px;
+
+            padding: 9px 14px;
+
+            font-family: 'Noto Sans Bengali', sans-serif;
+            font-size: 13px;
+            font-weight: 500;
+
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .copy-button:hover {
+            background: #126b40;
+        }
+
+
+        /* ==============================
+           Donation Message
+        ============================== */
+
+        .donation-note {
+            margin-top: 40px;
+            padding: 25px;
+
+            background: #edf5ee;
+            border-left: 4px solid #198754;
+            border-radius: 8px;
+
+            text-align: center;
+        }
+
+        .donation-note p {
+            font-family: 'Noto Sans Bengali', sans-serif;
+            font-size: 15px;
+            line-height: 2;
+            color: #315b40;
+            margin: 0;
+        }
+
+
+        /* ==============================
+           Mobile Responsive
+        ============================== */
+
+        @media (max-width: 768px) {
+
+            .donation-section {
+                padding: 45px 15px;
+            }
+
+            .donation-heading {
+                margin-bottom: 30px;
+            }
+
+            .donation-heading h1 {
+                font-size: 25px;
+                line-height: 1.8;
+            }
+
+            .donation-heading p {
+                font-size: 14px;
+                line-height: 2;
+            }
+
+            .donation-subtitle {
+                font-size: 14px;
+            }
+
+            .donation-cards {
+                grid-template-columns: minmax(0, 1fr);
+                gap: 20px;
+            }
+
+            .donation-card {
+                padding: 25px 20px;
+            }
+
+            .donation-card h2 {
+                font-size: 21px;
+            }
+
+            .donation-logo {
+                width: 145px;
+                height: 75px;
+            }
+
+            .donation-logo img {
+                max-height: 65px;
+            }
+
+            .donation-info p {
+                font-size: 14px;
+            }
+
+            .donation-number span {
+                font-size: 15px;
+            }
+
+            .donation-note {
+                margin-top: 25px;
+                padding: 20px 15px;
+            }
+
+            .donation-note p {
+                font-size: 14px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- ==============================
+         Header
+    ============================== -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <!-- Logo and Website Name -->
+
+            <div class="logo">
+
+                <img src="./images/logo.jpg" alt="Jamia Islamia Bohorgram Logo">
+
+                <span>Jamia Islamia Bohorgram</span>
+
+            </div>
+
+
+            <!-- Mobile Menu Button -->
+
+            <button
+                class="menu-toggle"
+                id="menu-toggle"
+                aria-label="Toggle Navigation Menu"
+                aria-expanded="false">
+
+                ☰
+
+            </button>
+
+
+            <!-- Navigation Menu -->
+
+            <ul class="nav-style" id="nav-menu">
+
+                <li><a class="link-style" href="./index.html">Home</a></li>
+
+                <li><a class="link-style" href="./students.html">Students</a></li>
+
+                <li><a class="link-style" href="./teachers.html">Teachers</a></li>
+
+                <li><a class="link-style" href="./results.html">Results</a></li>
+
+                <li><a class="link-style" href="./photos.html">Photos</a></li>
+
+                <li><a class="link-style" href="./videos.html">Videos</a></li>
+
+            </ul>
+
+
+            <!-- Donate Button -->
+
+            <button class="donate-button" id="donate-button">
+
+                <a class="donate-pass" href="./donate.html">Donate</a>
+
+            </button>
+
+        </nav>
+
+
+        <!-- Background Overlay -->
+
+        <div class="menu-overlay" id="menu-overlay"></div>
+
+    </header>
+
+
+
+    <!-- ==============================
+         Main Donation Section
+    ============================== -->
+
+    <main>
+
+        <section class="donation-section">
+
+            <div class="donation-container">
+
+
+                <!-- Donation Heading -->
+
+                <div class="donation-heading">
+
+                    <span class="donation-subtitle">
+                        আপনার সহযোগিতাই আমাদের শক্তি
+                    </span>
+
+                    <h1>
+                        আপনার অনুদানে এগিয়ে যাবে দ্বীনি শিক্ষার এই প্রতিষ্ঠান
+                    </h1>
+
+                    <p>
+                        জামেয়া ইসলামিয়া বহরগ্রামের দ্বীনি শিক্ষা কার্যক্রম,
+                        শিক্ষার্থীদের উন্নয়ন ও অবকাঠামোগত অগ্রগতিতে
+                        আপনার আন্তরিক সহযোগিতা আমাদের অনুপ্রেরণা।
+                    </p>
+
+                </div>
+
+
+
+                <!-- Donation Cards -->
+
+                <div class="donation-cards">
+
+
+                    <!-- bKash Donation Card -->
+
+                    <div class="donation-card">
+
+                        <div class="donation-logo">
+
+                            <img
+                                src="./images/bkash-logo.png"
+                                alt="bKash Logo">
+
+                        </div>
+
+                        <h2>
+                            বিকাশের মাধ্যমে অনুদান
+                        </h2>
+
+                        <div class="donation-info">
+
+                            <p>
+                                <strong>অ্যাকাউন্টের ধরন:</strong>
+                                ব্যক্তিগত
+                            </p>
+
+                            <p>
+                                <strong>অনুদান পাঠানোর নম্বর:</strong>
+                            </p>
+
+                            <div class="donation-number">
+
+                                <span id="bkash-number">
+                                    01712173672
+                                </span>
+
+                                <button
+                                    class="copy-button"
+                                    onclick="copyNumber('bkash-number', this)">
+
+                                    কপি করুন
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+
+                    <!-- Pubali Bank Donation Card -->
+
+                    <div class="donation-card">
+
+                        <div class="donation-logo">
+
+                            <img
+                                src="./images/pubali-bank-logo.png"
+                                alt="Pubali Bank PLC Logo">
+
+                        </div>
+
+                        <h2>
+                            পূবালী ব্যাংকের মাধ্যমে অনুদান
+                        </h2>
+
+                        <div class="donation-info">
+
+                            <p>
+                                <strong>ব্যাংকের নাম:</strong>
+                                পূবালী ব্যাংক পিএলসি
+                            </p>
+
+                            <p>
+                                <strong>অ্যাকাউন্টের নাম:</strong>
+                                জামেয়া ইসলামিয়া বহরগ্রাম
+                            </p>
+
+                            <p>
+                                <strong>শাখার নাম:</strong>
+                                বুধবারী বাজার শাখা
+                            </p>
+
+                            <p>
+                                <strong>অ্যাকাউন্ট নম্বর:</strong>
+                            </p>
+
+                            <div class="donation-number">
+
+                                <span id="bank-number">
+                                    1597901003686
+                                </span>
+
+                                <button
+                                    class="copy-button"
+                                    onclick="copyNumber('bank-number', this)">
+
+                                    কপি করুন
+
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                </div>
+
+
+
+                <!-- Donation Message -->
+
+                <div class="donation-note">
+
+                    <p>
+                        দ্বীনি শিক্ষার এই খেদমতকে এগিয়ে নিতে
+                        আপনার সামান্য সহযোগিতাও হতে পারে
+                        অনেক বড় অবদান।
+
+                        আল্লাহ তাআলা আপনাদের দান ও সহযোগিতা কবুল করুন।
+                        আমিন।
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- ==============================
+         Footer
+    ============================== -->
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+
+            <!-- Footer About -->
+
+            <div class="footer-about">
+
+                <div class="footer-logo">
+
+                    <img
+                        src="./images/logo.jpg"
+                        alt="জামেয়া ইসলামিয়া বহরগ্রাম লোগো">
+
+                    <h3>জামেয়া ইসলামিয়া বহরগ্রাম</h3>
+
+                </div>
+
+                <p>
+                    ১৯৬৯ সালে একটি হাফিজিয়া মাদরাসা হিসেবে যাত্রা শুরু করে
+                    বহরগ্রাম মাদরাসা। দীর্ঘ পথপরিক্রমায় আজ এখানে
+                    দ্বীনি শিক্ষার ৮টি বিভাগে অধ্যয়নের সুযোগ রয়েছে।
+                </p>
+
+            </div>
+
+
+
+            <!-- Important Links -->
+
+            <div class="footer-links">
+
+                <h3>গুরুত্বপূর্ণ লিংক</h3>
+
+                <ul>
+
+                    <li>
+                        <a href="./index.html">হোম</a>
+                    </li>
+
+                    <li>
+                        <a href="./about.html">মাদরাসা পরিচিতি</a>
+                    </li>
+
+                    <li>
+                        <a href="./index.html#contact">যোগাযোগ</a>
+                    </li>
+
+                    <li>
+                        <a href="./index.html#departments">শিক্ষা কার্যক্রম</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+
+            <!-- Contact Information -->
+
+            <div class="footer-contact">
+
+                <h3>যোগাযোগ</h3>
+
+                <p>
+                    বহরগ্রাম, গোলাপগঞ্জ<br>
+                    সিলেট
+                </p>
+
+                <p>
+                    <a href="tel:01712173672">
+                        01712-173672
+                    </a>
+                </p>
+
+                <p>
+                    <a href="mailto:bohorgrammadrasa@gmail.com">
+                        bohorgrammadrasa@gmail.com
+                    </a>
+                </p>
+
+            </div>
+
+
+
+            <!-- Social Links -->
+
+            <div class="footer-social">
+
+                <h3>আমাদের সঙ্গে যুক্ত থাকুন</h3>
+
+                <a
+                    href="https://www.facebook.com/Bohorgram.Jamia"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="facebook-link">
+
+                    Facebook পেজ
+
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- Copyright -->
+
+        <div class="footer-bottom">
+
+            <p>
+                &copy; 2026 জামেয়া ইসলামিয়া বহরগ্রাম।
+                সর্বস্বত্ব সংরক্ষিত।
+            </p>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- ==============================
+         Mobile Navigation JavaScript
+    ============================== -->
+
+    <script>
+
+        const menuToggle = document.getElementById('menu-toggle');
+
+        const navMenu = document.getElementById('nav-menu');
+
+        const menuOverlay = document.getElementById('menu-overlay');
+
+
+        // Toggle Menu
+
+        function toggleMenu() {
+
+            const isOpen = navMenu.classList.toggle('active');
+
+            menuOverlay.classList.toggle('active', isOpen);
+
+            document.body.classList.toggle('menu-open', isOpen);
+
+            menuToggle.setAttribute('aria-expanded', isOpen);
+
+        }
+
+
+        // Close Menu
+
+        function closeMenu() {
+
+            navMenu.classList.remove('active');
+
+            menuOverlay.classList.remove('active');
+
+            document.body.classList.remove('menu-open');
+
+            menuToggle.setAttribute('aria-expanded', 'false');
+
+        }
+
+
+        menuToggle.addEventListener('click', toggleMenu);
+
+        menuOverlay.addEventListener('click', closeMenu);
+
+
+        // Close Menu After Clicking a Link
+
+        const navLinks = document.querySelectorAll('.link-style');
+
+        navLinks.forEach(function(link) {
+
+            link.addEventListener('click', closeMenu);
+
+        });
+
+
+        // Close Menu by Escape Key
+
+        document.addEventListener('keydown', function(event) {
+
+            if (event.key === 'Escape') {
+
+                closeMenu();
+
+            }
+
+        });
+
+    </script>
+
+
+
+    <!-- ==============================
+         Copy Account Number
+    ============================== -->
+
+    <script>
+
+        function copyNumber(elementId, button) {
+
+            const number = document
+                .getElementById(elementId)
+                .textContent
+                .trim();
+
+            navigator.clipboard.writeText(number)
+
+                .then(function() {
+
+                    const oldText = button.textContent;
+
+                    button.textContent = 'কপি হয়েছে!';
+
+                    setTimeout(function() {
+
+                        button.textContent = oldText;
+
+                    }, 2000);
+
+                })
+
+                .catch(function() {
+
+                    alert('নম্বর কপি করা যায়নি। নম্বরটি নিজে কপি করুন।');
+
+                });
+
+        }
+
+    </script>
+
+
+</body>
+
+</html>
