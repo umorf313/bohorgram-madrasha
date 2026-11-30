@@ -104,18 +104,19 @@
         /* Institution Logos */
 
         .donation-logo {
-            width: 160px;
-            height: 85px;
+            width: 100%;
+            height: 100px;
 
             display: flex;
             align-items: center;
-            justify-content: flex-start;
-            margin-bottom: 20px;
+            justify-content: center;
+
+            margin: 0 auto 20px;
         }
 
         .donation-logo img {
-            max-width: 100%;
-            max-height: 75px;
+            max-width: 180px;
+            max-height: 85px;
 
             width: auto;
             height: auto;
@@ -275,12 +276,13 @@
             }
 
             .donation-logo {
-                width: 145px;
-                height: 75px;
+                width: 100%;
+                height: 85px;
             }
 
             .donation-logo img {
-                max-height: 65px;
+                max-width: 160px;
+                max-height: 70px;
             }
 
             .donation-info p {
@@ -757,39 +759,80 @@
 
 
     <!-- ==============================
-         Copy Account Number
+         Copy Account Number and Open bKash
     ============================== -->
 
     <script>
 
-        function copyNumber(elementId, button) {
+        async function copyNumber(elementId, button) {
 
             const number = document
                 .getElementById(elementId)
                 .textContent
                 .trim();
 
-            navigator.clipboard.writeText(number)
+            const oldText = button.textContent;
 
-                .then(function() {
 
-                    const oldText = button.textContent;
+            // Check whether the user is using Android
 
-                    button.textContent = 'কপি হয়েছে!';
+            const isAndroid = /Android/i.test(navigator.userAgent);
+
+
+            // bKash Android App Intent
+
+            const bkashAppUrl =
+                'intent://#Intent;' +
+                'action=android.intent.action.MAIN;' +
+                'category=android.intent.category.LAUNCHER;' +
+                'package=com.bKash.customerapp;' +
+                'S.browser_fallback_url=' +
+                encodeURIComponent('https://www.bkash.com/index.php/en/app') +
+                ';end';
+
+
+            try {
+
+                // Copy account number
+
+                const copyPromise = navigator.clipboard.writeText(number);
+
+
+                // If this is the bKash number on Android,
+                // try to open the bKash app
+
+                if (elementId === 'bkash-number' && isAndroid) {
 
                     setTimeout(function() {
 
-                        button.textContent = oldText;
+                        window.location.href = bkashAppUrl;
 
-                    }, 2000);
+                    }, 250);
 
-                })
+                }
 
-                .catch(function() {
 
-                    alert('নম্বর কপি করা যায়নি। নম্বরটি নিজে কপি করুন।');
+                // Wait for copy operation
 
-                });
+                await copyPromise;
+
+
+                // Show success message
+
+                button.textContent = 'কপি হয়েছে!';
+
+                setTimeout(function() {
+
+                    button.textContent = oldText;
+
+                }, 2000);
+
+
+            } catch (error) {
+
+                alert('নম্বর কপি করা যায়নি। নম্বরটি নিজে কপি করুন।');
+
+            }
 
         }
 
