@@ -1964,3 +1964,695 @@ header {
     }
 
 }
+/* ========================================
+   ADMISSION PAGE DESIGN
+======================================== */
+
+.admission-page {
+    font-family: 'Noto Sans Bengali', sans-serif;
+    color: #26352e;
+    background: #f7faf8;
+}
+
+.admission-page h1,
+.admission-page h2,
+.admission-page h3 {
+    font-family: 'Noto Serif Bengali', serif;
+}
+
+
+/* HERO SECTION */
+
+.admission-hero {
+    background: linear-gradient(120deg, #064e3b, #087454);
+    padding: 75px 20px;
+    text-align: center;
+    color: #fff;
+    position: relative;
+    overflow: hidden;
+}
+
+.admission-hero::before,
+.admission-hero::after {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 50%;
+}
+
+.admission-hero::before {
+    top: -130px;
+    left: -60px;
+}
+
+.admission-hero::after {
+    bottom: -170px;
+    right: -50px;
+}
+
+.admission-hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 750px;
+    margin: auto;
+}
+
+.admission-label {
+    display: inline-block;
+    color: #facc15;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 12px;
+}
+
+.admission-hero h1 {
+    font-size: 38px;
+    margin: 0 0 15px;
+    font-weight: 700;
+}
+
+.admission-hero p {
+    font-size: 16px;
+    line-height: 1.9;
+    color: #e5f3ed;
+    margin: 0 auto 22px;
+}
+
+.academic-year {
+    display: inline-block;
+    background: rgba(255,255,255,0.13);
+    border: 1px solid rgba(255,255,255,0.25);
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-size: 15px;
+}
+
+.academic-year strong {
+    color: #facc15;
+}
+
+
+/* MAIN CONTAINER */
+
+.admission-container {
+    max-width: 1150px;
+    width: 92%;
+    margin: auto;
+    padding: 55px 0 70px;
+}
+
+
+/* NOTICE CARD */
+
+.notice-card {
+    display: flex;
+    gap: 22px;
+    align-items: flex-start;
+    background: #fff;
+    border: 1px solid #e4eee8;
+    border-left: 5px solid #facc15;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.04);
+    margin-bottom: 65px;
+}
+
+.notice-icon {
+    flex-shrink: 0;
+    width: 55px;
+    height: 55px;
+    background: #fff8dc;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 27px;
+}
+
+.section-small-title {
+    color: #0b7956;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.notice-content h2 {
+    font-size: 23px;
+    color: #064e3b;
+    margin: 8px 0 12px;
+}
+
+.notice-content p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #56645d;
+    margin: 0;
+}
+
+.admission-date {
+    display: inline-flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    background: #f0f8f3;
+    padding: 10px 16px;
+    border-radius: 8px;
+    margin-top: 18px;
+    font-size: 14px;
+}
+
+.admission-date strong {
+    color: #087454;
+}
+
+
+/* SECTION HEADING */
+
+.admission-section {
+    margin-bottom: 70px;
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.section-heading > span {
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    color: #0b895e;
+}
+
+.section-heading h2 {
+    font-size: 27px;
+    color: #064e3b;
+    margin: 8px 0 10px;
+}
+
+.section-heading p {
+    color: #6b7770;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* TEACHER CARDS */
+
+.teacher-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.teacher-card {
+    background: #fff;
+    border: 1px solid #e7eee9;
+    border-radius: 13px;
+    padding: 25px 22px;
+    position: relative;
+    transition: 0.3s ease;
+    overflow: hidden;
+}
+
+.teacher-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(6,78,59,0.09);
+    border-color: #b8d9c9;
+}
+
+.teacher-number {
+    width: 38px;
+    height: 38px;
+    background: #e8f5ed;
+    color: #087454;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    margin-bottom: 16px;
+}
+
+.teacher-card h3 {
+    font-size: 16px;
+    color: #064e3b;
+    margin: 0 0 6px;
+    line-height: 1.7;
+}
+
+.teacher-name {
+    font-size: 14px;
+    color: #66746c;
+    line-height: 1.9;
+    margin: 12px 0 0;
+}
+
+
+/* OLD STUDENT BOX */
+
+.old-student-box {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 28px;
+    background: #fff9e8;
+    border: 1px solid #f3e5b9;
+    border-radius: 14px;
+    margin-bottom: 70px;
+}
+
+.old-student-icon {
+    width: 50px;
+    height: 50px;
+    flex-shrink: 0;
+    background: #fff0bd;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+}
+
+.old-student-box h3 {
+    color: #71520a;
+    font-size: 19px;
+    margin: 0 0 10px;
+}
+
+.old-student-box p {
+    color: #6f6242;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+
+/* FEE TABLE */
+
+.fee-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background: #fff;
+    border-radius: 13px;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.04);
+}
+
+.fee-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 650px;
+    text-align: center;
+}
+
+.fee-table th {
+    background: #064e3b;
+    color: #fff;
+    font-weight: 600;
+    padding: 17px 14px;
+    font-size: 14px;
+}
+
+.fee-table td {
+    padding: 16px 14px;
+    border-bottom: 1px solid #edf1ee;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.fee-table tbody tr:nth-child(even) {
+    background: #f5faf7;
+}
+
+.fee-table tbody tr:hover {
+    background: #eaf5ee;
+}
+
+.fee-table td:nth-child(2) {
+    text-align: left;
+    font-weight: 600;
+    color: #344b3e;
+}
+
+.fee-table td:nth-child(3) {
+    color: #087454;
+    font-weight: 700;
+}
+
+.fee-note {
+    margin-top: 18px;
+    background: #edf8f1;
+    border-left: 4px solid #087454;
+    border-radius: 8px;
+    padding: 16px 20px;
+    color: #405b4a;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* DOCUMENT CARDS */
+
+.document-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.document-card {
+    background: #fff;
+    border: 1px solid #e6eee8;
+    border-radius: 13px;
+    padding: 27px;
+    text-align: center;
+}
+
+.document-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #edf8f1;
+    margin: 0 auto 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+}
+
+.document-card h3 {
+    color: #064e3b;
+    font-size: 18px;
+    margin: 0 0 10px;
+}
+
+.document-card p {
+    color: #69776f;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+
+/* RULES LIST */
+
+.rules-list {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+}
+
+.rule-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    background: #fff;
+    border: 1px solid #e8eee9;
+    border-radius: 11px;
+    padding: 20px;
+}
+
+.rule-number {
+    flex-shrink: 0;
+    width: 35px;
+    height: 35px;
+    border-radius: 9px;
+    background: #eaf5ed;
+    color: #087454;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 14px;
+}
+
+.rule-item p {
+    color: #56645c;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 3px 0 0;
+}
+
+
+/* ADMISSION PROCESS */
+
+.admission-process {
+    margin-bottom: 70px;
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.process-card {
+    background: #fff;
+    border: 1px solid #e5eee8;
+    border-radius: 13px;
+    padding: 28px 23px;
+    text-align: center;
+}
+
+.process-number {
+    width: 48px;
+    height: 48px;
+    background: #064e3b;
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 21px;
+    font-weight: 700;
+    margin: 0 auto 17px;
+}
+
+.process-card h3 {
+    color: #064e3b;
+    font-size: 18px;
+    margin: 0 0 12px;
+}
+
+.process-card p {
+    color: #69766f;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+
+/* CONTACT SECTION */
+
+.admission-contact {
+    background: linear-gradient(120deg, #064e3b, #087454);
+    border-radius: 16px;
+    padding: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    color: #fff;
+}
+
+.contact-content > span {
+    color: #facc15;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.contact-content h2 {
+    font-size: 22px;
+    margin: 8px 0;
+}
+
+.contact-content p {
+    font-size: 14px;
+    color: #e0eee7;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.contact-button {
+    flex-shrink: 0;
+    display: inline-block;
+    text-decoration: none;
+    background: #facc15;
+    color: #173c2d;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.contact-button:hover {
+    background: #ffe36b;
+    transform: translateY(-2px);
+}
+
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 900px) {
+
+    .teacher-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .admission-hero {
+        padding: 65px 20px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .admission-hero {
+        padding: 50px 18px;
+    }
+
+    .admission-hero h1 {
+        font-size: 27px;
+    }
+
+    .admission-hero p {
+        font-size: 14px;
+    }
+
+    .academic-year {
+        font-size: 13px;
+    }
+
+    .admission-container {
+        width: 92%;
+        padding: 35px 0 45px;
+    }
+
+    .notice-card {
+        padding: 20px 17px;
+        gap: 13px;
+        margin-bottom: 50px;
+    }
+
+    .notice-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 21px;
+    }
+
+    .notice-content h2 {
+        font-size: 18px;
+        line-height: 1.6;
+    }
+
+    .notice-content p {
+        font-size: 13px;
+    }
+
+    .admission-date {
+        font-size: 12px;
+        padding: 9px 11px;
+    }
+
+    .section-heading h2 {
+        font-size: 22px;
+    }
+
+    .section-heading p {
+        font-size: 13px;
+    }
+
+    .teacher-grid {
+        grid-template-columns: 1fr;
+        gap: 13px;
+    }
+
+    .teacher-card {
+        padding: 20px;
+    }
+
+    .old-student-box {
+        padding: 20px 16px;
+        gap: 12px;
+        margin-bottom: 50px;
+    }
+
+    .old-student-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 20px;
+    }
+
+    .old-student-box h3 {
+        font-size: 17px;
+    }
+
+    .old-student-box p {
+        font-size: 13px;
+    }
+
+    .fee-table th,
+    .fee-table td {
+        padding: 13px 10px;
+        font-size: 12px;
+    }
+
+    .fee-note {
+        font-size: 13px;
+        padding: 14px;
+    }
+
+    .document-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .document-card {
+        padding: 23px 18px;
+    }
+
+    .rule-item {
+        padding: 15px 12px;
+        gap: 11px;
+    }
+
+    .rule-item p {
+        font-size: 13px;
+    }
+
+    .rule-number {
+        width: 30px;
+        height: 30px;
+        font-size: 12px;
+    }
+
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admission-contact {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px 20px;
+    }
+
+    .contact-content h2 {
+        font-size: 19px;
+    }
+
+    .contact-button {
+        width: 100%;
+        text-align: center;
+        box-sizing: border-box;
+    }
+
+}
