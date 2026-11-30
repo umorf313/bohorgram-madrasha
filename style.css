@@ -1577,3 +1577,390 @@ img {
 .donate-pass{
     text-decoration: none;
 }
+/* =========================
+   ABOUT PAGE STYLES
+========================= */
+
+.about-page {
+    display: block;
+    width: 100%;
+    min-width: 0;
+}
+
+/* Page heading */
+.about-page .about-page-hero {
+    display: block;
+    width: 100%;
+    padding: 55px 20px;
+    text-align: center;
+    color: #fff;
+    background: linear-gradient(135deg, #064e3b, #176344);
+}
+
+.about-page .about-page-hero h2 {
+    font-family: "Noto Serif Bengali", serif;
+    font-size: clamp(1.6rem, 4vw, 2.4rem);
+    line-height: 1.6;
+    margin: 0 0 10px;
+}
+
+.about-page .about-page-hero p {
+    max-width: 750px;
+    margin: 0 auto;
+    color: #e3eee7;
+}
+
+/* Main content wrapper */
+.about-page .about-page-container {
+    display: block;
+    width: min(1100px, calc(100% - 32px));
+    margin: 42px auto 65px;
+}
+
+/* Intro card */
+.about-page .about-page-intro {
+    display: block;
+    width: 100%;
+    padding: 22px 25px;
+    margin: 0 0 28px;
+    background: #fffdf5;
+    border: 1px solid #f0e8c9;
+    border-right: 5px solid #facc15;
+    border-radius: 12px;
+}
+
+.about-page .about-page-intro p {
+    margin: 0 0 10px;
+}
+
+.about-page .about-page-intro p:last-child {
+    margin-bottom: 0;
+}
+
+/* Information sections */
+.about-page .about-page-section {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    margin: 0 0 28px;
+    background: #fff;
+    border: 1px solid #dfe8df;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.about-page .about-page-section h3 {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 13px 22px;
+    color: #064e3b;
+    background: #f5f8f5;
+    border-bottom: 1px solid #dfe8df;
+    font-family: "Noto Serif Bengali", serif;
+    font-size: 1.25rem;
+    line-height: 1.7;
+}
+
+.about-page .about-page-content {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 20px 24px;
+}
+
+/* Lists */
+.about-page .about-page-list {
+    display: block;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.about-page .about-page-list li {
+    display: block;
+    padding: 9px 0;
+    border-bottom: 1px dashed #e3e9e3;
+}
+
+.about-page .about-page-list li:last-child {
+    border-bottom: 0;
+}
+
+/* Departments */
+.about-page .about-page-departments {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 24px;
+    padding-left: 24px;
+    margin: 0;
+}
+
+.about-page .about-page-departments li {
+    min-width: 0;
+    padding: 3px 0;
+}
+
+/* Income paragraph */
+.about-page .about-page-income {
+    margin-top: 12px;
+}
+
+/* Bank account cards */
+.about-page .about-page-account {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    padding: 16px;
+    margin: 0 0 14px;
+    background: #fbfdfb;
+    border: 1px solid #dfe8df;
+    border-radius: 9px;
+}
+
+.about-page .about-page-account:last-child {
+    margin-bottom: 0;
+}
+
+.about-page .about-page-account h4 {
+    margin: 0 0 6px;
+    color: #064e3b;
+    font-size: 1.05rem;
+}
+
+.about-page .about-page-account p {
+    margin: 0 0 5px;
+    overflow-wrap: anywhere;
+}
+
+.about-page .about-page-account p:last-child {
+    margin-bottom: 0;
+}
+
+/* Future plan */
+.about-page .about-page-future {
+    display: block;
+    width: 100%;
+    padding: 22px 25px;
+    margin-top: 8px;
+    background: #f0f7f1;
+    border: 1px solid #d6e7d7;
+    border-radius: 12px;
+}
+
+.about-page .about-page-future h3 {
+    margin: 0 0 8px;
+    color: #064e3b;
+    font-family: "Noto Serif Bengali", serif;
+}
+
+.about-page .about-page-future p {
+    margin: 0;
+}
+
+/* Tablet */
+@media (max-width: 850px) {
+    .about-page .about-page-container {
+        width: calc(100% - 28px);
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .about-page .about-page-hero {
+        padding: 38px 16px;
+    }
+
+    .about-page .about-page-container {
+        width: calc(100% - 24px);
+        margin: 25px auto 40px;
+    }
+
+    .about-page .about-page-intro,
+    .about-page .about-page-content,
+    .about-page .about-page-future {
+        padding: 17px;
+    }
+
+    .about-page .about-page-section h3 {
+        padding: 12px 17px;
+        font-size: 1.1rem;
+    }
+
+    .about-page .about-page-departments {
+        grid-template-columns: 1fr;
+        gap: 5px;
+    }
+}
+/* ==========================================
+   FINAL GLOBAL FIX
+   Typography + Sticky Navbar + Responsive
+========================================== */
+
+
+/* =========================
+   1. Global Typography
+========================= */
+
+html {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+    scroll-behavior: smooth;
+}
+
+body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+
+    font-family: 'Noto Sans Bengali', sans-serif;
+
+    font-weight: 400;
+    line-height: 1.8;
+    color: #333;
+
+    -webkit-font-smoothing: antialiased;
+}
+
+
+/* সাধারণ লেখার ফন্ট */
+
+p,
+li,
+a,
+button,
+input,
+textarea,
+label,
+span {
+    font-family: 'Noto Sans Bengali', sans-serif;
+}
+
+
+/* সাধারণ শিরোনাম */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Noto Serif Bengali', serif;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   2. Sticky Navbar Fix
+========================= */
+
+header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1002;
+}
+
+.navbar {
+    position: relative;
+    width: 100%;
+    z-index: 1002;
+}
+
+
+/* =========================
+   3. Hero Typography
+========================= */
+
+.hero-content,
+.hero-content p {
+    font-family: 'Noto Sans Bengali', sans-serif;
+}
+
+.madrasha-name,
+.hero-location {
+    font-family: 'Noto Serif Bengali', serif;
+}
+
+
+/* =========================
+   4. About Section
+========================= */
+
+.about-content h2 {
+    font-family: 'Noto Serif Bengali', serif;
+}
+
+.about-content p {
+    font-family: 'Noto Sans Bengali', sans-serif;
+    line-height: 2;
+}
+
+
+/* =========================
+   5. Statistics
+========================= */
+
+.stat-card p {
+    font-family: 'Noto Sans Bengali', sans-serif;
+}
+
+
+/* =========================
+   6. Departments
+========================= */
+
+.departments-heading h2,
+.department-card h3 {
+    font-family: 'Noto Serif Bengali', serif;
+}
+
+.departments-heading p,
+.department-card p {
+    font-family: 'Noto Sans Bengali', sans-serif;
+    line-height: 1.9;
+}
+
+
+/* =========================
+   7. About Page
+========================= */
+
+.about-page {
+    font-family: 'Noto Sans Bengali', sans-serif;
+}
+
+.about-page h2,
+.about-page h3,
+.about-page h4 {
+    font-family: 'Noto Serif Bengali', serif;
+}
+
+.about-page p,
+.about-page li {
+    font-family: 'Noto Sans Bengali', sans-serif;
+    line-height: 2;
+}
+
+
+/* =========================
+   8. Mobile Typography
+========================= */
+
+@media screen and (max-width: 768px) {
+
+    body {
+        font-size: 15px;
+    }
+
+    p {
+        line-height: 1.9;
+    }
+
+    .link-style {
+        font-family: 'Noto Sans Bengali', sans-serif;
+    }
+
+}
