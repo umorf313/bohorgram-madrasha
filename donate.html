@@ -320,8 +320,6 @@
 
         <nav class="navbar">
 
-            <!-- Logo and Website Name -->
-
             <div class="logo">
 
                 <img src="./images/logo.jpg" alt="Jamia Islamia Bohorgram Logo">
@@ -773,51 +771,34 @@
 
             const oldText = button.textContent;
 
-
-            // Check whether the user is using Android
-
             const isAndroid = /Android/i.test(navigator.userAgent);
 
 
-            // bKash Android App Intent
+            // Copy the number
 
-            const bkashAppUrl =
-                'intent://#Intent;' +
-                'action=android.intent.action.MAIN;' +
-                'category=android.intent.category.LAUNCHER;' +
-                'package=com.bKash.customerapp;' +
-                'S.browser_fallback_url=' +
-                encodeURIComponent('https://www.bkash.com/index.php/en/app') +
-                ';end';
+            const copyPromise = navigator.clipboard.writeText(number);
+
+
+            // Open bKash app directly on Android
+
+            if (elementId === 'bkash-number' && isAndroid) {
+
+                const bkashAppUrl =
+                    'intent://#Intent;' +
+                    'scheme=android-app;' +
+                    'package=com.bKash.customerapp;' +
+                    'action=android.intent.action.MAIN;' +
+                    'category=android.intent.category.LAUNCHER;' +
+                    'end';
+
+                window.location.href = bkashAppUrl;
+
+            }
 
 
             try {
 
-                // Copy account number
-
-                const copyPromise = navigator.clipboard.writeText(number);
-
-
-                // If this is the bKash number on Android,
-                // try to open the bKash app
-
-                if (elementId === 'bkash-number' && isAndroid) {
-
-                    setTimeout(function() {
-
-                        window.location.href = bkashAppUrl;
-
-                    }, 250);
-
-                }
-
-
-                // Wait for copy operation
-
                 await copyPromise;
-
-
-                // Show success message
 
                 button.textContent = 'কপি হয়েছে!';
 
@@ -826,7 +807,6 @@
                     button.textContent = oldText;
 
                 }, 2000);
-
 
             } catch (error) {
 
